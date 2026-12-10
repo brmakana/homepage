@@ -97,15 +97,15 @@ ul li:hover > .authorName {
 /* Dark mode styles */
 @media (prefers-color-scheme: dark) {
     body {
-        background-color: black;
-        color: #6AAB73;
+        background-color: #323236;
+        color: #E6E4E0;
     }
     a:hover {
-        color: #e0e0e0;
+        color: #6AAB73;
     }
 
     a {
-        color: #6AAB73;
+        color: #E6E4E0;
         font-size: small;
         font-family: Century Gothic, sans-serif;
     }
